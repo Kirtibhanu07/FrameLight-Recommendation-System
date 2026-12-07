@@ -1,4 +1,4 @@
-# FrameLight · Personalized Movie Discovery
+# FrameLight — Personalized Recommendation System
 
 A reproducible movie recommendation project with a Streamlit interface, FastAPI service, BPR matrix factorization, LightGCN, genre hybridization, and an audited offline evaluation.
 
@@ -22,7 +22,7 @@ python -m pytest -q
 streamlit run app.py --server.port 8503
 ```
 
-Training produces local serving artifacts. The download and training steps are required in a fresh checkout. The current workspace already contains trained artifacts. Exact installed versions are recorded in requirements.lock.txt.
+Training produces local serving artifacts. The download and training steps are required in a fresh checkout. Exact installed versions are recorded in requirements.lock.txt.
 
 Run the API separately:
 
